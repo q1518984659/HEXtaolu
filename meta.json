@@ -1,0 +1,12 @@
+{
+  "dataDate": "2026-12-12",
+  "sourceExportDate": "2026-12-12",
+  "gameVersion": "16.24",
+  "schema": 1,
+  "locale": "zh-CN",
+  "routines": 529,
+  "size": 658613,
+  "sha256": "33bd208f5eb04dce159ddf07860dd130645b18484a572538cb1851dfb961780b",
+  "exportedAt": "2026-12-19T17:44:22.218Z",
+  "source": "HextechARAMHelper"
+}
