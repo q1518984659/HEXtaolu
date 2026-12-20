@@ -1,0 +1,7 @@
+[
+  {
+    "revision": "1.0",
+    "contentType": "text/markdown",
+    "content": "修复OPGG框关闭后还会自动弹出\n\n软件架构整体重写，所有功能都已写进Akari里面"
+  }
+]
