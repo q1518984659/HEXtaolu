@@ -1,7 +1,12 @@
 [
   {
-    "版本": "1.0",
+    "version": "1.0",
     "contentType": "text/markdown",
-    "内容": "修复OPGG框关闭后还会自动弹出丨增加多个主题样式\n\n软件架构整体重写，所有功能都已写进Akari里面"
+    "content": "修复OPGG框关闭后还会自动弹出丨增加多个主题样式\n\n软件架构整体重写，所有功能都已写进Akari里面"
+  },
+  {
+    "version": "1.1",
+    "contentType": "text/markdown",
+    "content": "修复OPGG框关闭异常弹出问题丨优化主题切换逻辑\n\n其他细节调整"
   }
 ]
